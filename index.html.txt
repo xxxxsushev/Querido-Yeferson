@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Feliz Cumpleaños Yeferson</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background: radial-gradient(circle at top,#1b1f4b,#050511);
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+header{
+padding:70px 20px;
+}
+
+h1{
+font-size:48px;
+}
+
+section{
+max-width:700px;
+margin:auto;
+padding:40px 20px;
+}
+
+.card{
+background:rgba(255,255,255,0.08);
+padding:25px;
+border-radius:20px;
+margin-top:20px;
+}
+
+button{
+padding:15px 25px;
+border:none;
+border-radius:25px;
+font-size:16px;
+cursor:pointer;
+background:#ff4da6;
+color:white;
+margin-top:20px;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+#secret{
+display:none;
+margin-top:20px;
+font-size:18px;
+line-height:1.6;
+}
+
+.star{
+position:fixed;
+width:2px;
+height:2px;
+background:white;
+animation:twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle{
+from{opacity:0.2;}
+to{opacity:1;}
+}
+
+#cake{
+font-size:45px;
+animation:bounce 1.5s infinite;
+}
+
+@keyframes bounce{
+0%{transform:translateY(0);}
+50%{transform:translateY(-10px);}
+100%{transform:translateY(0);}
+}
+
+.fallingStar{
+position:fixed;
+width:3px;
+height:20px;
+background:white;
+opacity:0.8;
+animation:fall 1s linear forwards;
+}
+
+@keyframes fall{
+from{transform:translateY(-100px) translateX(0);}
+to{transform:translateY(800px) translateX(200px);opacity:0;}
+}
+
+.heart{
+position:fixed;
+font-size:22px;
+animation:float 7s linear infinite;
+}
+
+@keyframes float{
+from{transform:translateY(100vh);}
+to{transform:translateY(-10vh);}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<audio autoplay loop>
+<source src="https://cdn.pixabay.com/audio/2022/03/10/audio_1e0d9f1c5b.mp3" type="audio/mpeg">
+</audio>
+
+<header>
+
+<h1>🎉 Feliz Cumpleaños Mi Amor 🎉</h1>
+
+<p>
+Para el chico que está a kilómetros de distancia…  
+pero que vive todos los días dentro de mi corazón 💗💗💗
+</p>
+
+</header>
+
+<section>
+
+<div class="card">
+
+<h2>🌟 Sobre ti</h2>
+
+<p>
+Mi amor, desde que llegaste a mi vida algo cambió dentro de mí.
+No sé exactamente cómo explicarlo… pero contigo todo se siente diferente, más bonito, más especial.
+</p>
+
+<p>
+Tu forma de hablar conmigo, tu forma de tratarme, tu cariño, tu paciencia… todo eso hace que cada día contigo sea algo que valoro muchísimo.
+</p>
+
+<p>
+Aunque haya kilómetros entre nosotros, siempre logras hacerme sentir cerca de ti.
+Y eso es algo que amo de ti, mi vida. 💗
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="card">
+
+<h2>💗 Cosas que amo de ti</h2>
+
+<p>💗 Tu forma tan linda de tratarme</p>
+<p>💗 Lo dulce que eres conmigo</p>
+<p>💗 Tus palabras bonitas</p>
+<p>💗 Cómo me haces sentir querida</p>
+<p>💗 Cómo logras hacerme sonreír incluso en días normales</p>
+<p>💗 La forma en que me haces sentir especial</p>
+<p>💗 Que contigo todo se siente más bonito</p>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="card">
+
+<h2>💌 Mensaje secreto</h2>
+
+<button onclick="mostrarMensaje()">Haz clic si amas a tu novia 💗</button>
+
+<p id="secret">
+
+Si estás leyendo esto, mi amor… significa que presionaste el botón.
+
+Y eso ya me hace sonreír un poquito.
+
+Solo quería aprovechar este pequeño espacio para decirte algo muy importante.
+
+Feliz cumpleaños, mi vida. 💗
+
+Hoy celebramos el día en que nació una persona muy especial.
+Una persona que con el tiempo se volvió alguien increíblemente importante para mí.
+
+Gracias por llegar a mi vida.
+Gracias por cada conversación.
+Gracias por cada momento bonito.
+Gracias por tu cariño y por la forma tan linda en la que me tratas.
+
+Tal vez hoy no podamos celebrar abrazándonos o estando en el mismo lugar…
+pero quiero que sepas que mi corazón está contigo.
+
+A veces la distancia es difícil, pero contigo vale completamente la pena.
+
+Porque tú, mi amor, eres alguien que hace que todo sea más bonito.
+
+Espero que este nuevo año de tu vida esté lleno de cosas hermosas:
+sonrisas, momentos felices, sueños cumplidos
+y muchas razones para sentirte orgulloso de ti mismo.
+
+Y espero también poder seguir estando contigo,
+acompañándote, riendo contigo
+y creando más recuerdos juntos.
+
+Feliz cumpleaños, mi cielo. 💗
+
+Te quiero muchísimo.
+
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="card">
+
+<h2>🎂 Para ti</h2>
+
+<p id="cake">🎂</p>
+
+<p>
+
+Mi amor, espero que hoy tengas un cumpleaños muy bonito.
+
+Quiero que recuerdes que hay alguien que piensa en ti con muchísimo cariño,
+alguien que te quiere mucho
+y que se siente feliz de tenerte en su vida.
+
+Gracias por ser tú.
+Gracias por existir.
+Gracias por todo lo bonito que traes a mi vida.
+
+Feliz cumpleaños, mi vida. 💗
+
+</p>
+
+<p>Con amor, Melissa 💗</p>
+
+</div>
+
+</section>
+
+<script>
+
+function mostrarMensaje(){
+
+document.getElementById("secret").style.display="block";
+
+for(let i=0;i<60;i++){
+let star=document.createElement("div");
+star.className="fallingStar";
+star.style.left=Math.random()*100+"%";
+star.style.top="-50px";
+document.body.appendChild(star);
+setTimeout(()=>{star.remove()},1000);
+}
+
+}
+
+for(let i=0;i<140;i++){
+let star=document.createElement("div");
+star.className="star";
+star.style.left=Math.random()*100+"%";
+star.style.top=Math.random()*100+"%";
+document.body.appendChild(star);
+}
+
+setInterval(()=>{
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="💗";
+heart.style.left=Math.random()*100+"%";
+document.body.appendChild(heart);
+
+setTimeout(()=>{heart.remove()},7000);
+
+},500);
+
+</script>
+
+</body>
+</html>
